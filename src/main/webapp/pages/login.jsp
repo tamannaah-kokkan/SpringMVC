@@ -1,0 +1,18 @@
+<html>
+<head>
+<title></title>
+</head>
+<body>
+    ${message}
+	<form action="/login-user" method="POST">
+		<label>Username:</label> <input type="text" name="username"> <br>
+		<br>
+		
+		<label>Password:</label> <input type="text" name="password"> <br>
+		<br>
+		
+		<input type="submit" value="Login">
+
+	</form>
+</body>
+</html>
