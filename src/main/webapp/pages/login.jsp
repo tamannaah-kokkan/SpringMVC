@@ -12,6 +12,8 @@
 		<br>
 		
 		<input type="submit" value="Login">
+		
+		<a href="/register">Register here</a>
 
 	</form>
 </body>

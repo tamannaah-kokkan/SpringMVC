@@ -45,6 +45,12 @@ public class TestController {
 		}
 		
 	}
+	
+	@RequestMapping("/register")
+	public String registerPage() {
+		return "registerPage";
+	}
+
 		
 //		@RequestMapping("/sign-up")
 //		private String signUpUser(@RequestParam String name,
